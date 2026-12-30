@@ -309,7 +309,7 @@ var WK=(function(){
 var TPL=$('app').innerHTML,stopCur=null;
 function start(kind){if(stopCur){try{stopCur()}catch(e){}stopCur=null}$('app').innerHTML=TPL;stopCur=(HX[kind]?bootHX(kind):boot(kind))||null}
 /* 상세 모델이 있는 장비는 별도 페이지를 안에 띄운다: [제목, 표시, 파일] */
-var HX={ex:['크롤러 굴삭기 3D 분해도','FIG. 01 · HX220A 비율 · 부품 87','hx220a.html'],wx:['휠 굴삭기 3D 분해도','FIG. 02 · HW175A CR 비율 · 부품 98','hw175a.html']};
+var HX={ex:['크롤러 굴삭기 3D 분해도','FIG. 01 · HX220A 비율 · 부품 87','hx220a.html'],wx:['휠 굴삭기 3D 분해도','FIG. 02 · HW175A CR 비율 · 부품 98','hw175a.html'],wl:['휠로더 3D 분해도','FIG. 03 · HL960A 비율 · 부품 87','hl960a.html']};
 function bootHX(kind){
   var t=HX[kind][0],ks=$('ksel');document.title=t;$('ttl').textContent=t;$('fig').textContent=HX[kind][1];
   [].slice.call($('app').children).forEach(function(c){if(!c.classList.contains('top'))c.remove()});
